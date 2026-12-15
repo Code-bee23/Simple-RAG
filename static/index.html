@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Simple RAG Assistant</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <header class="header">
+
+            <div class="brand">
+                <div class="brand-icon">✦</div>
+
+                <div>
+                    <h1>Company Assistant</h1>
+                    <p>Powered by Retrieval-Augmented Generation</p>
+                </div>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                Your documents are indexed
+            </div>
+
+        </header>
+
+        <main class="main-container">
+
+            <section class="welcome-section">
+
+                <div class="welcome-icon">✦</div>
+
+                <h2>Ask your documents anything.</h2>
+
+                <p>
+                    Your AI assistant searches your knowledge
+                    base and provides answers using your documents.
+                </p>
+
+                <div class="suggestions">
+
+                    <button type="button" class="suggestion"
+                        data-question="How many annual leave days do employees receive?">
+                        Annual leave policy
+                    </button>
+
+                    <button type="button" class="suggestion"
+                        data-question="What is the yearly learning budget?">
+                        Learning budget
+                    </button>
+
+                    <button type="button" class="suggestion"
+                        data-question="What are the help desk support hours?">
+                        Support hours
+                    </button>
+
+                </div>
+
+            </section>
+
+            <section id="messages" class="messages">
+
+            </section>
+
+            <form id="chat-form" class="chat-form">
+
+                <input
+                    type="text"
+                    id="question"
+                    placeholder="Ask a question about your documents..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="send-button">
+                    Send ↑
+                </button>
+
+            </form>
+
+            <p class="footer-note">
+                AI-generated answers may contain errors.
+                Check the retrieved sources.
+            </p>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
